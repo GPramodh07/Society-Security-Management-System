@@ -1,0 +1,161 @@
+    /* General Body */
+    body {
+        margin: 20px;
+        font-family: Arial, sans-serif;
+        background-color: #000;
+        color: #eee;
+        text-align: center;
+      }
+      
+      /* Header */
+      header {
+        margin-bottom: 12px;
+      }
+      header h1 {
+        color: rgba(0, 255, 0, 0.85);
+        margin: 10px 0 20px;
+      }
+      
+      /* Main Flex Layout (two stacked boxes in a column for mobile, side-by-side on wide screens) */
+      .main-flex {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      
+      /* Left & Right "cards" */
+      .top-container,
+      .bottom-container {
+        background-color: #111;
+        padding: 15px;
+        border: 1px solid rgba(0, 255, 0, 0.3);
+        border-radius: 8px;
+        box-shadow: 0 0 8px rgba(0, 255, 0, 0.18);
+        width: 48%;
+        box-sizing: border-box;
+      }
+      
+      /* If you want the top (pending visitors) to appear above vendors on narrow screens,
+         this keeps layout stable. */
+      @media (max-width: 900px) {
+        .top-container,
+        .bottom-container {
+          width: 100%;
+        }
+      }
+      
+      /* Section headings */
+      .top-container h2,
+      .bottom-container h2 {
+        color: rgba(0, 255, 0, 0.8);
+        margin-bottom: 12px;
+      }
+      
+      /* Table styling (matches other pages) */
+      .table {
+        background-color: #111;
+        color: #fff;
+        border: 1px solid rgba(0, 255, 0, 0.3);
+      }
+      
+      .table thead {
+        background-color: rgba(0, 255, 0, 0.12);
+        color: rgba(0, 255, 0, 0.95);
+        font-weight: bold;
+      }
+      
+      .table th,
+      .table td {
+        border-color: rgba(0, 255, 0, 0.16) !important;
+        vertical-align: middle;
+        color: #fff;
+        padding: 8px 10px;
+      }
+      
+      .table tbody tr:hover {
+        background-color: rgba(0, 255, 0, 0.04);
+      }
+      
+      /* Edit button style */
+      .edit-btn {
+        color: #00ff00;
+        text-decoration: none;
+        font-weight: bold;
+        transition: transform 0.15s;
+      }
+      .edit-btn:hover { transform: scale(1.06); }
+      
+      /* Back & Logout buttons styling (neon buttons) */
+      .button-bar {
+        width: 100%;
+        text-align: center;
+        margin-top: 18px;
+      }
+      
+      /* Use anchor tags with classes .back-btn and .logout-btn in HTML */
+      .back-btn,
+      .logout-btn {
+        display: inline-block;
+        margin: 6px 10px;
+        padding: 9px 18px;
+        border-radius: 6px;
+        font-weight: bold;
+        text-decoration: none;
+        transition: all 0.18s ease;
+        border: 2px solid rgba(0, 255, 0, 0.5);
+        color: rgba(0, 255, 0, 0.95);
+        background-color: transparent;
+      }
+      
+      /* Back button hover (neon fill) */
+      .back-btn:hover {
+        background-color: rgba(0, 255, 0, 0.9);
+        color: #000;
+        box-shadow: 0 0 18px rgba(0, 255, 0, 0.45);
+        transform: translateY(-2px);
+      }
+      
+      /* Logout has red accent */
+      .logout-btn {
+        border-color: rgba(255, 0, 0, 0.5);
+        color: rgba(255, 0, 0, 0.9);
+      }
+      .logout-btn:hover {
+        background-color: rgba(255, 0, 0, 0.9);
+        color: #000;
+        box-shadow: 0 0 18px rgba(255, 0, 0, 0.35);
+        transform: translateY(-2px);
+      }
+      
+      /* Utility: center the back button under the top-container if you move it inside */
+      .top-container .back-btn {
+        margin-top: 12px;
+      }
+      
+      /* Small screens adjustments so tables scroll horizontally if needed */
+      @media (max-width: 600px) {
+        .table-responsive {
+          overflow-x: auto;
+        }
+        th, td { white-space: nowrap; }
+      }
+
+      a {
+        display: inline-block;
+        background-color: rgba(0, 255, 0, 0.7);
+        color: #000 !important; /* black text */
+        font-weight: bold;
+        text-decoration: none;
+        padding: 8px 16px;
+        border-radius: 6px;
+        margin: 15px 10px 0 10px;
+        transition: all 0.2s ease;
+      }
+      
+      a:hover {
+        background-color: rgba(0, 255, 0, 0.9);
+        transform: scale(1.05);
+        color: #000 !important; /* keep text black on hover */
+      }

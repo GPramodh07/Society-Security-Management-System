@@ -1,0 +1,205 @@
+/* -------------------------
+   style_3.css - Neon Simple Layout (Updated)
+   ------------------------- */
+
+/* General Page */
+body {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #eee;
+    line-height: 1.4;
+  }
+  
+  /* Title */
+  h1 {
+    color: rgba(0, 255, 0, 0.85);
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  /* ---------- Layout ----------
+     Left: building-container + resident-container
+     Right: flat-container + add-flat-container
+  */
+  
+  /* Left Column */
+  .building-container,
+  .resident-container {
+    float: left;
+    width: 32%;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    padding-right: 12px;
+  }
+  
+  /* Right Column */
+  .flat-container,
+  .add-flat-container {
+    float: right;
+    width: 66%;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    padding-left: 12px;
+  }
+  
+  /* Clear Floats */
+  body::after {
+    content: "";
+    display: block;
+    clear: both;
+  }
+  
+  /* Box Style */
+  .building-container,
+  .resident-container,
+  .flat-container,
+  .add-flat-container {
+    background-color: #111;
+    border: 1px solid rgba(0,255,0,0.12);
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 0 6px rgba(0,255,0,0.05);
+  }
+  
+  /* Headings */
+  h2 {
+    color: rgba(0,255,0,0.8);
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 18px;
+  }
+  
+  /* ---------- Table Styling ---------- */
+  .table {
+    width: 100%;
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid rgba(0,255,0,0.12);
+  }
+  
+  .table thead {
+    background-color: rgba(0,255,0,0.10);
+    color: rgba(0,255,0,0.9);
+    font-weight: 600;
+  }
+  
+  .table th,
+  .table td {
+    padding: 8px 10px;
+    vertical-align: middle;
+    color: #fff;
+    border-color: rgba(0,255,0,0.08) !important;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+  
+  .table tbody tr:hover {
+    background-color: rgba(0,255,0,0.04);
+  }
+  
+  /* Scroll for wide tables */
+  .flat-container,
+  .building-container,
+  .resident-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* ---------- Buttons (Edit/Delete) ---------- */
+  .edit-btn,
+  .delete-btn {
+    text-decoration: none;
+    font-weight: 700;
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: transform 0.18s ease, opacity 0.18s ease;
+  }
+  
+  .edit-btn { color: #00ff00; }
+  .delete-btn { color: #ff4d4d; }
+  
+  .edit-btn:hover,
+  .delete-btn:hover {
+    transform: scale(1.08);
+    opacity: 0.9;
+  }
+  
+  /* ---------- Add Flat Form ---------- */
+  .add-flat-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .add-flat-container input[type="text"],
+  .add-flat-container input[type="number"],
+  .add-flat-container select,
+  .add-flat-container input[type="submit"] {
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(0,255,0,0.14);
+    background-color: #000;
+    color: #fff;
+    outline: none;
+    box-sizing: border-box;
+  }
+  
+  .add-flat-container input:focus,
+  .add-flat-container select:focus {
+    border-color: rgba(0,255,0,0.7);
+    box-shadow: 0 0 6px rgba(0,255,0,0.06);
+  }
+  
+  /* Submit Button */
+  .add-flat-container input[type="submit"] {
+    background-color: rgba(0,255,0,0.75);
+    color: #000;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    transition: background 0.18s ease, transform 0.12s ease;
+  }
+  
+  .add-flat-container input[type="submit"]:hover {
+    background-color: rgba(0,255,0,0.92);
+    transform: translateY(-1px);
+  }
+  
+  /* ---------- Responsive ---------- */
+  @media (max-width: 900px) {
+    .building-container,
+    .resident-container,
+    .flat-container,
+    .add-flat-container {
+      float: none;
+      width: 100%;
+      padding: 10px 6px;
+    }
+  }
+  
+  /* ---------- Bottom Buttons Below Form ---------- */
+.button-group {
+  margin-top: 14px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.nav-btn {
+  background-color: rgba(0, 255, 0, 0.75);
+  color: #000;
+  font-weight: 700;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.nav-btn:hover {
+  background-color: rgba(0, 255, 0, 0.92);
+  transform: scale(1.05);
+}
